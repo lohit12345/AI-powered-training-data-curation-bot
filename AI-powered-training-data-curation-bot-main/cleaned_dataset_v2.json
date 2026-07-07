@@ -1,0 +1,14 @@
+[
+  {
+    "Input": "Machine Learning Basics Machine learning is a subset of artificial intelligence that focuses on algorithms that can learn from data. --- These algorithms improve automatically through experience. Machine learning applications include image recognition, natural language processing, and predictive analytics.",
+    "Result": "of the machine learning basics content. Machine learning is an AI subset that uses algorithms to learn from data and improve through experience, with applications in image recognition, NLP, and predictive analytics."
+  },
+  {
+    "Input": "Healthcare AI Applications Artificial intelligence in healthcare includes diagnostic tools, treatment planning, and drug discovery. AI systems can analyze medical images, predict patient outcomes, and assist in surgical procedures. The integration of AI in healthcare has shown promising results in early disease detection and personalized medicine.",
+    "Result": "AI in healthcare encompasses diagnostic tools, treatment planning, and drug discovery. These systems analyze medical images, predict outcomes, assist in surgery, and have shown promise in early disease detection and personalized medicine."
+  },
+  {
+    "Input": "Python Programming Guide Python is a high-level programming language known for its simplicity and readability. --- It supports multiple programming paradigms including procedural, object-oriented, and functional programming. Python is widely used in web development, data science, artificial intelligence, and automation.",
+    "Result": "This is a summary of Python programming. Python is a high-level, readable language supporting multiple paradigms like procedural, object-oriented, and functional programming, with applications in web development, data science, AI, and automation."
+  }
+]

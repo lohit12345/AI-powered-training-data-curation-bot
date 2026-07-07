@@ -1,0 +1,22 @@
+[
+  {
+    "Input": "Page 1: Machine Learning Basics\t■\n\nMachine learning is a subset of artificial intelligence that focuses on algorithms that can learn from data. ---\n\nPage 2: These algorithms improve automatically through experience.\n\nhttps://example.com/ml-basics 10:30 AM\n\nMachine learning applications include image recognition, natural language processing, and predictive analytics.",
+    "Result": "Here is a highly accurate, dense, and insightful summary of the machine learning basics content. Machine learning is an AI subset that uses algorithms to learn from data and improve through experience, with applications in image recognition, NLP, and predictive analytics."
+  },
+  {
+    "Input": "Page 1: Healthcare AI Applications\n\nArtificial intelligence in healthcare includes diagnostic tools, treatment planning, and drug discovery. AI systems can analyze medical images, predict patient outcomes, and assist in surgical procedures.\n\nPage 2: The integration of AI in healthcare has shown promising results in early disease detection and personalized medicine.",
+    "Result": "AI in healthcare encompasses diagnostic tools, treatment planning, and drug discovery. These systems analyze medical images, predict outcomes, assist in surgery, and have shown promise in early disease detection and personalized medicine."
+  },
+  {
+    "Input": "Input contains noisy web markup and insufficient meaningful content for summarization.",
+    "Result": "Unable to process the input due to noisy web markup."
+  },
+  {
+    "Input": "Short text",
+    "Result": "Too brief"
+  },
+  {
+    "Input": "Python Programming Guide\t■\n\nPython is a high-level programming language known for its simplicity and readability. ---\n\nIt supports multiple programming paradigms including procedural, object-oriented, and functional programming.\n\nwww.python.org 2024-01-15\n\nPython is widely used in web development, data science, artificial intelligence, and automation.",
+    "Result": "This is a comprehensive overview of Python programming. Python is a high-level, readable language supporting multiple paradigms like procedural, object-oriented, and functional programming, with applications in web development, data science, AI, and automation."
+  }
+]

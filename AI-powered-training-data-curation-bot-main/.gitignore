@@ -1,0 +1,53 @@
+# Training Data Bot - Generated Files
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files
+output/
+outputs/
+temp/
+temp_uploads/
+cache/
+*.log
+*.pdf
+*.xlsx
+*.xls
+*.mp4
+
+# Environment
+.env
+.env.local
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.bin
+*.safetensors
+models/
+
+# Large datasets
+data/large/
+datasets/
+*.csv
+*.tsv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/ 
